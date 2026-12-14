@@ -28,10 +28,6 @@
   <remove-project name="platform/external/conscrypt" />
   <project path="external/conscrypt" name="aospa-pipa/android_external_conscrypt" remote="aospa" />
 
-  <!-- Frameworks -->
-  <remove-project name="platform/frameworks/opt/telephony" />
-  <project path="frameworks/opt/telephony" name="aospa-op12/android_frameworks_opt_telephony" remote="aospa" />
-
   <!-- Hardware -->
   <remove-project name="AOSPA/android_hardware_qcom_thermal" />
   <project path="vendor/qcom/opensource/thermal-hal" name="aospa-op12/android_hardware_qcom_thermal" remote="aospa" />
