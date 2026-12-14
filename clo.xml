@@ -12,6 +12,10 @@
     <linkfile src="tools" dest="build/tools" />
   </project>
 
+  <!-- Core -->
+  <remove-project name="platform/art" />
+  <project path="art" name="aospa-pipa/android_art" remote="aospa" revision="test2" />
+
   <!-- Frameworks -->
   <remove-project name="AOSPA/android_frameworks_av" />
   <project path="frameworks/av" name="aospa-op12/android_frameworks_av" remote="aospa" revision="test2" />
@@ -31,11 +35,27 @@
   <!-- Packages -->
   <remove-project name="AOSPA/android_packages_apps_Settings" />
   <project path="packages/apps/Settings" name="aospa-pipa/android_packages_apps_Settings" remote="aospa" revision="test2" />
+  <remove-project name="AOSPA/android_packages_modules_Bluetooth" />
+  <project path="packages/modules/Bluetooth" name="aospa-pipa/android_packages_modules_Bluetooth" remote="aospa" revision="test2" />
+  <remove-project name="AOSPA/android_packages_services_Telecomm" />
+  <project path="packages/services/Telecomm" name="aospa-pipa/android_packages_services_Telecomm" remote="aospa" revision="test2" />
 
   <!-- System -->
   <remove-project name="AOSPA/android_system_core" />
   <project path="system/core" name="aospa-pipa/android_system_core" remote="aospa" revision="test2" />
+  <remove-project name="AOSPA/android_system_media" />
+  <project path="system/media" name="aospa-pipa/android_system_media" remote="aospa" revision="test2" />
   <remove-project name="platform/system/memory/libmeminfo" />
   <project path="system/memory/libmeminfo" name="aospa-pipa/android_system_memory_libmeminfo" remote="aospa" revision="test2" />
+  <remove-project name="AOSPA/android_system_memory_lmkd" />
+  <project path="system/memory/lmkd" name="aospa-pipa/android_system_memory_lmkd" remote="aospa" revision="test2" />
+  <remove-project name="platform/system/sepolicy" />
+  <project path="system/sepolicy" name="aospa-op12/android_system_sepolicy" remote="aospa" revision="test2" />
+
+  <!-- Vendor (QCOM QSSI) -->
+  <remove-project name="AOSPA/android_vendor_qcom-opensource_bluetooth-commonsys" />
+  <project path="vendor/qcom/opensource/commonsys/bluetooth" name="aospa-pipa/android_vendor_qcom-opensource_bluetooth-commonsys" remote="aospa" revision="test2" />
+  <remove-project name="AOSPA/android_vendor_qcom_opensource_commonsys-intf_display" />
+  <project path="vendor/qcom/opensource/commonsys-intf/display" name="aospa-pipa/android_vendor_qcom_opensource_commonsys-intf_display" remote="aospa" revision="test2" />
 
 </manifest>
