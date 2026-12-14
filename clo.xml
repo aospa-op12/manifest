@@ -15,6 +15,11 @@
   <!-- Core -->
   <remove-project name="platform/art" />
   <project path="art" name="aospa-pipa/android_art" remote="aospa" revision="test2" />
+  <remove-project name="AOSPA/android_bionic" />
+  <project path="bionic" name="aospa-pipa/android_bionic" remote="aospa" revision="test2" />
+
+  <!-- External -->
+  <project path="external/json-c" name="platform/external/json-c" remote="clo-la" revision="44413d7813a4dfbdd99c81ed3b1ff420ec273045" />
 
   <!-- Frameworks -->
   <remove-project name="AOSPA/android_frameworks_av" />
@@ -37,12 +42,18 @@
   <project path="packages/apps/Settings" name="aospa-pipa/android_packages_apps_Settings" remote="aospa" revision="test2" />
   <remove-project name="AOSPA/android_packages_modules_Bluetooth" />
   <project path="packages/modules/Bluetooth" name="aospa-pipa/android_packages_modules_Bluetooth" remote="aospa" revision="test2" />
+  <remove-project name="AOSPA/android_packages_modules_Connectivity" />
+  <project path="packages/modules/Connectivity" name="aospa-pipa/android_packages_modules_Connectivity" remote="aospa" revision="test2" />
+  <remove-project name="platform/packages/providers/DownloadProvider" />
+  <project path="packages/providers/DownloadProvider" name="aospa-pipa/android_packages_providers_DownloadProvider" remote="aospa" revision="test2" />
   <remove-project name="AOSPA/android_packages_services_Telecomm" />
   <project path="packages/services/Telecomm" name="aospa-pipa/android_packages_services_Telecomm" remote="aospa" revision="test2" />
 
   <!-- System -->
   <remove-project name="AOSPA/android_system_core" />
   <project path="system/core" name="aospa-pipa/android_system_core" remote="aospa" revision="test2" />
+  <remove-project name="AOSPA/android_system_fs_fs_mgr" />
+  <project path="system/fs/fs_mgr" name="aospa-pipa/android_system_fs_fs_mgr" remote="aospa" revision="test2" />
   <remove-project name="AOSPA/android_system_media" />
   <project path="system/media" name="aospa-pipa/android_system_media" remote="aospa" revision="test2" />
   <remove-project name="platform/system/memory/libmeminfo" />
